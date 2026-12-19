@@ -37,4 +37,4 @@ tests.
 
 ## License
 
-Not yet chosen.
+Mugda3 is released under the [Apache License 2.0](LICENSE), copyright © 2026 Karl Mehltretter.
